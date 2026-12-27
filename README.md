@@ -43,8 +43,8 @@ This is a simple Rock-Paper-Scissors game implemented using HTML, CSS, and JavaS
 
 1. Clone the repository and open `index.html` in your browser:
    ```bash
-   git clone https://github.com/muhammadhozaif/rock-paper-scissor-js.git
-   cd rock-paper-scissor-js
+   git clone https://github.com/muhammadhozaif/rock-paper-scissors-js.git
+   cd rock-paper-scissors-js
    ```
 2. Click on the **Rock**, **Paper**, or **Scissors** buttons to choose your move.
 3. The game will display the result of each round and update the score.
