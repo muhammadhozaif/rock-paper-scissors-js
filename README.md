@@ -1,4 +1,4 @@
-# Rock-Paper-Scissors Game
+﻿# Rock-Paper-Scissors Game
 
 This is a simple Rock-Paper-Scissors game implemented using HTML, CSS, and JavaScript. The game allows a player to compete against the computer, with both the player and the computer choosing between rock, paper, or scissors. The game runs for five rounds and displays the score after each round, along with the final result.
 
@@ -31,17 +31,21 @@ This is a simple Rock-Paper-Scissors game implemented using HTML, CSS, and JavaS
 
 1. The game starts with 0 rounds.
 2. After each round, the round number is updated, and the current scores are displayed.
-3. If the round limit of 5 is reached, the game ends, and the winner is displayed.
+3. After 5 rounds, the next click displays the final result (win/lose with scores) and resets the round counter and scores to 0.
 
 ## Files
 
 - **index.html**: The main HTML file where the game interface is located.
-- **styles.css**: CSS file for styling the game interface.
+- **style.css**: CSS file for styling the game interface.
 - **script.js**: JavaScript file that implements the logic of the game.
 
 ## How to Play
 
-1. Open the game in a web browser.
+1. Clone the repository and open `index.html` in your browser:
+   ```bash
+   git clone https://github.com/muhammadhozaif/rock-paper-scissor-js.git
+   cd rock-paper-scissor-js
+   ```
 2. Click on the **Rock**, **Paper**, or **Scissors** buttons to choose your move.
 3. The game will display the result of each round and update the score.
 4. After 5 rounds, the game will show whether you won or lost and reset the scores.
